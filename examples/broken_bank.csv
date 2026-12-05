@@ -1,0 +1,8 @@
+id;question;answer1;answer2;answer3;answer4;answer5;answer6;answer7;answer8;answer9;answer10;correct;group;hint
+1;Первый вопрос;A;B;;;;;;;;;0;ITR_Section1;Пояснение
+1;Дубликат id;A;B;;;;;;;;;0;ITR_Section1;Пояснение
+2;;A;B;;;;;;;;;5;BAD;Пояснение
+3;Один вариант ответа;A;;;;;;;;;;0;ITR_Section1;Пояснение
+4;Повтор индекса;A;B;;;;;;;;;0,0;ITR_Section1;Пояснение
+5;Первый вопрос;A;B;;;;;;;;;0;ITR_Section1;Дубликат вопроса
+6;Строка с 14 колонками;A;B;;;;;;;;;0;ITR_Section1
